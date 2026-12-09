@@ -35,7 +35,7 @@
     <main.java.package>io.phasetwo.keycloak.admin</main.java.package>
     <httpcomponents.version>4.5.14</httpcomponents.version>
     <httpcore.version>4.4.16</httpcore.version>
-    <jackson.version>2.17.2</jackson.version>
+    <jackson.version>2.18.12</jackson.version>
     <junit.version>5.11.2</junit.version>
     <keycloak.version>26.8.2</keycloak.version>
     <keycloak-admin-client.version>26.0.13</keycloak-admin-client.version>
